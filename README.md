@@ -178,7 +178,15 @@ Pakistan 🇵🇰
 
 <h2>🖼️ Application Screenshots</h2>
 
-<h3>🔐 Login Screen</h3>
+<!-- <h3>🔐 Login Screen</h3>
+<p align="center">
+<img 
+  src="Frontend/public/ScreenShort/posDashboard.PNG" 
+  width="90%" 
+  style="border-radius:12px; box-shadow:0 10px 25px rgba(0,0,0,.25);" 
+/>
+</p> -->
+<h3>Dashboard Screen</h3>
 <p align="center">
 <img 
   src="Frontend/public/ScreenShort/posDashboard.PNG" 
